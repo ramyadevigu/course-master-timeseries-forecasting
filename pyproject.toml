@@ -1,0 +1,20 @@
+[project]
+name = "course-master-timeseries-forecasting"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "Ramya Devi Gummella",email = "ramyadevi.gummella@gmail.com"}
+]
+requires-python = ">=3.14,<4.0.0"
+dependencies = [
+    "numpy (>=2.5.5,<3.0.0)",
+    "pandas (>=3.1.1,<4.0.0)",
+    "matplotlib (>=3.11.2,<4.0.0)",
+    "datasetsforecast (>=1.1.0,<2.0.0)",
+    "neuralforecast (>=3.3.1,<4.0.0)"
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
